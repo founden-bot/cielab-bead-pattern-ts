@@ -1,0 +1,24 @@
+{
+  "name": "cielab-bead-pattern-ts",
+  "version": "1.0.0",
+  "description": "Pure TypeScript Perler / Hama / Artkal fuse bead & DMC cross-stitch quantizer with CIELAB matching, 29x29 pegboard tiling, CSV BOM & 1:1 mm A4 PDF.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "homepage": "https://almighty.you/image-to-bead-pattern",
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "keywords": [
+    "perler-beads",
+    "hama-beads",
+    "artkal",
+    "cross-stitch",
+    "dmc",
+    "cielab",
+    "dithering",
+    "pixel-art",
+    "pdf",
+    "typescript"
+  ]
+}
