@@ -1,5 +1,8 @@
 # cielab-bead-pattern-ts
 
+**English** | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md)
+
+
 Pure TypeScript browser-side **fuse bead (Perler, Hama Midi, Artkal S) and DMC cross-stitch** pattern generator:
 
 - **Perceptual CIELAB color quantization:** Converts sRGB pixels into CIE L*a*b* and matches against real purchasable brand palettes (48 Perler, 40 Hama Midi, 44 Artkal S, 40 DMC floss SKUs) instead of washed-out RGB distance.
